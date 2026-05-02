@@ -1,0 +1,446 @@
+body {
+  margin: 0;
+  background: #0F0F0F;
+  color: white;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+.artist-img {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 50%;   /* 👈 circular */
+  margin: 40px auto 20px;
+  display: block;
+  border: 2px solid #1A1A1A;
+}
+
+/* TITLES */
+.title {
+  font-family: 'Oswald', sans-serif;
+  font-size: 3rem;
+}
+
+.release {
+  font-family: 'Oswald';
+}
+
+/* CARD */
+.card {
+  background: #1A1A1A;
+  border-radius: 20px;
+  padding: 20px;
+  margin: 20px auto;
+  width: 90%;
+  max-width: 400px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.card {
+  max-width: 320px;
+}
+
+.main-card {
+  transition: 0.3s ease;
+}
+
+.main-card .cta {
+  flex: none;
+  min-width: 90px;
+}
+
+.main-card .cta-buttons {
+  flex-direction: row;
+  justify-content: center;
+  gap: 12px;
+  max-width: none;
+}
+
+.main-card:hover {
+  transform: translateY(-8px) scale(1.02);
+}
+
+/* COVER */
+.cover {
+  width: 100%;
+  height: 220px;
+  object-fit: cover; 
+  border-radius: 12px;
+}
+
+/* HOVER EXPAND */
+.hover-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 0;
+  overflow: visible;
+  width: 320px;
+  margin: 20px auto;
+  border-radius: 20px;
+  background: #1A1A1A;
+  transition: 0.4s ease;
+}
+
+/* Imagen */
+.hover-card .cover {
+  width: 100%;
+  transition: 0.4s ease;
+}
+
+/* Contenido oculto */
+.hover-card .card-content {
+  width: 0;
+  opacity: 0;
+  padding: 0;
+  transition: 0.4s ease;
+  position: relative;
+  z-index: 2;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 10px;
+}
+
+/* HOVER → EXPANSIÓN */
+.hover-card:hover {
+  width: 520px;
+}
+
+/* Imagen se reduce */
+.hover-card:hover .cover {
+  width: 50%;
+  height: 220px;
+}
+
+/* Contenido aparece */
+.hover-card:hover .card-content {
+  width: 50%;
+  opacity: 1;
+  padding: 20px;
+}
+
+/* ICONS */
+.platforms {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.icon {
+  position: relative;
+  padding: 12px;
+  border-radius: 10px;
+  background: #222;
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+/* TOOLTIP */
+.icon::after {
+  content: attr(data-label);
+  position: absolute;
+  left: 50%;
+  bottom: -35px;
+  transform: translateX(-50%);
+  background: #C1121F;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  opacity: 0;
+  white-space: nowrap;
+  transition: 0.3s;
+}
+
+/* Mostrar tooltip */
+.icon:hover::after {
+  opacity: 1;
+  bottom: -45px;
+}
+
+.icon:hover {
+  transform: scale(1.1);
+}
+
+/* BRAND COLORS */
+.youtube:hover {
+  background: #FF0000;
+}
+
+.spotify:hover {
+  background: #1DB954;
+}
+
+.apple:hover {
+  background: #FA57C1;
+}
+
+@media (max-width: 768px) {
+  .hover-card {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+  }
+
+  @media (max-width: 768px) {
+  .hover-card .card-content {
+    width: 100% !important;
+  }
+}
+
+  .hover-card .cover {
+    width: 45%;
+    height: auto;
+  }
+
+  .hover-card .card-content {
+    width: 55%;
+    opacity: 1;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 480px) {
+  .main-card .cta-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+.cover {
+  width: 100%;
+  height: auto;
+  max-height: 250px;
+  object-fit: cover;
+}
+
+/* SOCIAL */
+.social-btn {
+  display: block;
+  margin: 10px auto;
+  padding: 15px;
+  width: 80%;
+  max-width: 300px;
+  background: #222;
+  border-radius: 20px;
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+}
+
+.social-btn:hover {
+  background: #C1121F;
+}
+
+/* FOOTER */
+footer {
+  margin-top: 40px;
+  padding: 20px;
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+/* ========================= */
+/* CTA BOTONES TIPO YOUTUBE */
+/* ========================= */
+
+.cta-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 35px;
+
+  flex-wrap: wrap;          
+  justify-content: flex-start;
+  max-width: 200px;       
+}
+
+.cta-buttons {
+    width: 100%;
+  }
+
+/* BOTÓN BASE */
+.cta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 10px 14px;
+  border-radius: 14px;
+
+  font-size: 13px;
+  font-weight: 500;
+
+  text-decoration: none;
+  color: white;
+
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.08);
+
+  transition: all 0.25s ease;
+}
+
+.cta {
+  opacity: 1;
+  transform: none;
+}
+
+.cta {
+  position: relative;
+  border: 1px solid rgba(255,255,255,0.08);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.svg-icon {
+  width: 16px;
+  height: 16px;
+  opacity: 0.9;
+}
+
+.cta .icon {
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+/* COLORES POR PLATAFORMA */
+.cta.youtube {
+  background: #FF0000;
+  box-shadow: 
+    0 0 0 2px rgba(255,255,255,0.15),
+    0 8px 25px rgba(255,0,0,0.5);
+}
+
+/* YOUTUBE */
+.cta.youtube:hover {
+  background: #FF0000;
+  box-shadow: 0 0 20px rgba(255,0,0,0.5);
+}
+
+.cta.spotify {
+  background: #1DB954;
+  box-shadow: 
+    0 0 0 2px rgba(255,255,255,0.15),
+    0 8px 25px rgba(29,185,84,0.5);
+}
+
+/* SPOTIFY */
+.cta.spotify:hover {
+  background: #1DB954;
+  box-shadow: 0 0 20px rgba(29,185,84,0.5);
+}
+
+.cta.apple {
+  background: #FA57C1;
+  box-shadow: 
+    0 0 0 2px rgba(255,255,255,0.15),
+    0 8px 25px rgba(250,87,193,0.5);
+}
+
+/* APPLE */
+.cta.apple:hover {
+  background: #FA57C1;
+  box-shadow: 0 0 20px rgba(250,87,193,0.5);
+}
+
+.cta span {
+  color: white;
+}
+
+/* HOVER BOTÓN */
+.cta:hover {
+  transform: scale(1.05);
+  box-shadow:
+    0 0 0 3px rgba(255,255,255,0.25),
+    0 10px 30px rgba(0,0,0,0.6);
+}
+
+/* ========================= */
+/* APARECER SOLO EN HOVER */
+/* ========================= */
+
+.hover-card .cta-buttons {
+  opacity: 0;
+  transition: 0.3s ease;
+}
+
+.hover-card:hover .cta-buttons {
+  opacity: 1;
+}
+
+/* ========================= */
+/* OVERLAY OSCURO PRO */
+/* ========================= */
+
+.hover-card {
+  position: relative;
+}
+
+.hover-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.3);
+  opacity: 0;
+  transition: 0.3s;
+  border-radius: 20px;
+  pointer-events: none;
+}
+
+.hover-card:hover::after {
+  opacity: 1;
+}
+
+/* ========================= */
+/* TITULO SIEMPRE VISIBLE */
+/* ========================= */
+
+.track-title {
+  position: absolute;
+  top: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  z-index: 3;
+
+  font-family: 'Oswald';
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+
+  background: rgba(0,0,0,0.8);
+  padding: 6px 14px;
+  border-radius: 10px;
+
+  backdrop-filter: blur(6px);
+}
+
+@media (max-width: 768px) {
+  .track-title {
+    left: 15px;
+    transform: none;
+  }
+}
+
+/* Se mueve cuando se expande */
+.hover-card:hover .track-title {
+  left: 55%;
+  transform: translateX(0);
+}
